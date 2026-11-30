@@ -1,0 +1,202 @@
+{
+ "trash": {
+  "name": "Lixeira inox Tramontina 12L",
+  "price": 103.9
+ },
+ "glasses": {
+  "name": "Jogo de taças de cristal Haus Concept",
+  "price": 104.9
+ },
+ "bowls": {
+  "name": "Jogo de potes de vidro Brinox",
+  "price": 114.9
+ },
+ "rack": {
+  "name": "Escorredor de louças inox",
+  "price": 129.9
+ },
+ "rug": {
+  "name": "Jogo de tapetes de cozinha",
+  "price": 139.9
+ },
+ "board": {
+  "name": "Tábua de corte em teca Stolf",
+  "price": 145.9
+ },
+ "kettle": {
+  "name": "Chaleira elétrica Oster 2L",
+  "price": 149
+ },
+ "thermos": {
+  "name": "Garrafa térmica Termolar 1L",
+  "price": 149.9
+ },
+ "toaster": {
+  "name": "Sanduicheira Oster",
+  "price": 149.99
+ },
+ "popcorn": {
+  "name": "Pipoqueira elétrica Mondial",
+  "price": 164.59
+ },
+ "cutlery": {
+  "name": "Faqueiro Tramontina 42 peças",
+  "price": 169.9
+ },
+ "pillow": {
+  "name": "Kit 2 travesseiros Duoflex",
+  "price": 176.99
+ },
+ "juicer": {
+  "name": "Espremedor de frutas Mondial",
+  "price": 177.67
+ },
+ "scale": {
+  "name": "Balança de cozinha digital Tramontina",
+  "price": 209.99
+ },
+ "processor": {
+  "name": "Mixer 3 em 1 Oster",
+  "price": 220.95
+ },
+ "pressure": {
+  "name": "Panela de pressão Tramontina 6L",
+  "price": 239.9
+ },
+ "rice": {
+  "name": "Panela elétrica de arroz Electrolux",
+  "price": 258.44
+ },
+ "iron": {
+  "name": "Ferro a vapor Arno Ultragliss",
+  "price": 262.11
+ },
+ "steam": {
+  "name": "Vaporizador de roupas Black+Decker",
+  "price": 262.11
+ },
+ "knives": {
+  "name": "Jogo de facas com cepo Tramontina",
+  "price": 264.99
+ },
+ "plates": {
+  "name": "Aparelho de jantar e chá Tramontina",
+  "price": 269.9
+ },
+ "fan": {
+  "name": "Ventilador de mesa Arno 40cm",
+  "price": 293.68
+ },
+ "bakeware": {
+  "name": "Assadeiras de vidro Marinex com tampa",
+  "price": 299.9
+ },
+ "blender": {
+  "name": "Liquidificador Philips Walita",
+  "price": 329.99
+ },
+ "coffee": {
+  "name": "Cafeteira espresso 3 Corações",
+  "price": 368.32
+ },
+ "mixer": {
+  "name": "Batedeira planetária Oster",
+  "price": 378.83
+ },
+ "airfryer": {
+  "name": "Grill elétrico Arno",
+  "price": 472.2
+ },
+ "desk": {
+  "name": "Escrivaninha Madesa",
+  "price": 479.99
+ },
+ "vacuum": {
+  "name": "Aspirador de pó e água Wap",
+  "price": 499
+ },
+ "officechair": {
+  "name": "Cadeira de escritório presidente",
+  "price": 499.9
+ },
+ "pans": {
+  "name": "Jogo de panelas Tramontina Glenz",
+  "price": 509.9
+ },
+ "purifier": {
+  "name": "Purificador de água Electrolux",
+  "price": 649.9
+ },
+ "speaker": {
+  "name": "Caixa de som LG Xboom Go",
+  "price": 699
+ },
+ "sewing": {
+  "name": "Máquina de costura Singer",
+  "price": 788.42
+ },
+ "microwave": {
+  "name": "Micro-ondas Brastemp 32L",
+  "price": 829
+ },
+ "airfryer2": {
+  "name": "Air fryer oven Electrolux 12L",
+  "price": 903.9
+ },
+ "dresser": {
+  "name": "Cômoda Demóbile London",
+  "price": 999.89
+ },
+ "oven": {
+  "name": "Forno elétrico de embutir Continental",
+  "price": 1529.99
+ },
+ "chair": {
+  "name": "Poltrona reclinável Matrix",
+  "price": 1549
+ },
+ "bed": {
+  "name": "Cama box baú casal com colchão",
+  "price": 1598.89
+ },
+ "stove": {
+  "name": "Fogão 5 bocas Consul",
+  "price": 1769
+ },
+ "washer": {
+  "name": "Máquina de lavar Electrolux 18kg",
+  "price": 2104.21
+ },
+ "wine": {
+  "name": "Adega Brastemp 33 garrafas",
+  "price": 2726
+ },
+ "aircon": {
+  "name": "Ar-condicionado Gree 12.000 BTUs",
+  "price": 2799
+ },
+ "tv": {
+  "name": "Smart TV LG 55\" 4K",
+  "price": 2899
+ },
+ "sofa": {
+  "name": "Sofá retrátil e reclinável",
+  "price": 3099.9
+ },
+ "dishwasher": {
+  "name": "Lava-louças Midea 14 serviços",
+  "price": 3439.78
+ },
+ "wardrobe": {
+  "name": "Guarda-roupa casal com espelho",
+  "price": 3499.9
+ },
+ "fridge": {
+  "name": "Geladeira duplex Consul 455L",
+  "price": 3699
+ },
+ "dining": {
+  "name": "Mesa de jantar com 6 cadeiras",
+  "price": 3999.99
+ }
+}
