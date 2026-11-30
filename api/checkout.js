@@ -3,9 +3,9 @@
 // nunca do navegador, para que ninguém altere o valor.
 const gifts = require('./_gifts.json');
 
-// InfiniteTag dos noivos, sem o "$". Pode ser trocada pela variável de
+// InfiniteTag dos noivos ($joao-vitor-stopa), sem o "$". Pode ser trocada pela variável de
 // ambiente INFINITEPAY_HANDLE na Vercel.
-const HANDLE = process.env.INFINITEPAY_HANDLE || '';
+const HANDLE = process.env.INFINITEPAY_HANDLE || 'joao-vitor-stopa';
 
 function findUrl(o) {
   if (!o || typeof o !== 'object') return null;
