@@ -1,7 +1,7 @@
 {
  "trash": {
-  "name": "Lixeira inox Tramontina 12L",
-  "price": 103.9
+  "name": "Lixeira inox Brinox Spin 12L",
+  "price": 89.9
  },
  "glasses": {
   "name": "Jogo de taças de cristal Haus Concept",
@@ -11,9 +11,9 @@
   "name": "Jogo de potes de vidro Brinox",
   "price": 114.9
  },
- "rack": {
-  "name": "Escorredor de louças inox",
-  "price": 129.9
+ "frypans": {
+  "name": "Jogo de frigideiras Tramontina Caribe",
+  "price": 119.99
  },
  "rug": {
   "name": "Jogo de tapetes de cozinha",
