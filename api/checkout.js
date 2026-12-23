@@ -13,7 +13,7 @@ const HANDLE = process.env.INFINITEPAY_HANDLE || 'joao-vitor-stopa';
 // Sem ela, a regra vale pelo que estiver configurado no app da InfinitePay.
 const API_KEY = process.env.INFINITEPAY_API_KEY || '';
 const PARCELAS_SEM_JUROS = 3;
-const PRECO_MINIMO = 120;
+const PRECO_MINIMO = 119.9;
 
 function findUrl(o) {
   if (!o || typeof o !== 'object') return null;
