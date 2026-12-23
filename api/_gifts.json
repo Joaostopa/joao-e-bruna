@@ -1,7 +1,11 @@
 {
- "rug": {
-  "name": "Jogo de tapetes de cozinha",
-  "price": 139.9
+ "toaster": {
+  "name": "Sanduicheira Electrolux Efficient Inox",
+  "price": 119.9
+ },
+ "cakeplate": {
+  "name": "Prato para bolo com pé e tampa Lyor",
+  "price": 119.99
  },
  "champagne": {
   "name": "Taças de champanhe de cristal Bohemia",
@@ -11,10 +15,6 @@
   "name": "Jogo de potes de vidro Brinox 12 peças",
   "price": 144.9
  },
- "board": {
-  "name": "Tábua de corte em teca Stolf",
-  "price": 145.9
- },
  "kettle": {
   "name": "Chaleira elétrica Oster 2L",
   "price": 149
@@ -23,8 +23,8 @@
   "name": "Garrafa térmica Termolar 1L",
   "price": 149.9
  },
- "toaster": {
-  "name": "Sanduicheira Oster",
+ "sheets": {
+  "name": "Jogo de cama casal bordado Havan Casa",
   "price": 149.99
  },
  "glasses": {
@@ -38,10 +38,6 @@
  "cutlery": {
   "name": "Faqueiro Tramontina 42 peças",
   "price": 169.9
- },
- "pillow": {
-  "name": "Kit 2 travesseiros Duoflex",
-  "price": 176.99
  },
  "juicer": {
   "name": "Espremedor de frutas Mondial",
@@ -58,6 +54,10 @@
  "pressure": {
   "name": "Panela de pressão Tramontina 6L",
   "price": 239.9
+ },
+ "percal": {
+  "name": "Jogo de cama casal percal Buona Fortuna",
+  "price": 249.99
  },
  "rice": {
   "name": "Panela elétrica de arroz Electrolux",
@@ -104,8 +104,8 @@
   "price": 378.83
  },
  "airfryer": {
-  "name": "Grill elétrico Arno",
-  "price": 472.2
+  "name": "Air fryer Electrolux 7L",
+  "price": 399.9
  },
  "desk": {
   "name": "Escrivaninha Madesa",
@@ -123,13 +123,13 @@
   "name": "Jogo de panelas Tramontina Glenz",
   "price": 509.9
  },
- "purifier": {
-  "name": "Purificador de água Electrolux",
-  "price": 649.9
- },
  "speaker": {
   "name": "Caixa de som LG Xboom Go",
   "price": 699
+ },
+ "purifier": {
+  "name": "Purificador de água IBBL Due",
+  "price": 699.9
  },
  "sewing": {
   "name": "Máquina de costura Singer",
@@ -139,13 +139,13 @@
   "name": "Micro-ondas Brastemp 32L",
   "price": 829
  },
- "airfryer2": {
-  "name": "Air fryer oven Electrolux 12L",
-  "price": 903.9
- },
  "dresser": {
   "name": "Cômoda Demóbile London",
   "price": 999.89
+ },
+ "airfryer2": {
+  "name": "Air fryer oven Wap 16L",
+  "price": 1199.9
  },
  "oven": {
   "name": "Forno elétrico de embutir Continental",
