@@ -40,9 +40,9 @@ function doPost(e) {
         const chave = (n) => String(n).trim().toLowerCase();
         const ja = s.getRange(1, 1, s.getLastRow(), 1).getValues().map((r) => chave(r[0]));
         const obs = (n) => (ja.includes(chave(n)) ? 'Nome repetido, confira' : '');
-        const linhas = [[seguro(d.nome), 'Adulto', '', seguro(d.recado), agora, obs(d.nome)]];
-        (d.acompanhantes || []).forEach((a) => linhas.push([seguro(a.nome), a.idade, seguro(d.nome), '', agora, obs(a.nome)]));
-        s.getRange(s.getLastRow() + 1, 1, linhas.length, 6).setValues(linhas);
+        const linhas = [[seguro(d.nome), 'Adulto', seguro(d.recado), agora, obs(d.nome)]];
+        (d.acompanhantes || []).forEach((a) => linhas.push([seguro(a.nome), a.idade, '', agora, obs(a.nome)]));
+        s.getRange(s.getLastRow() + 1, 1, linhas.length, 5).setValues(linhas);
       } else {
         ss.getSheetByName(NAO_VAO).appendRow([seguro(d.nome), seguro(d.recado), agora]);
       }
