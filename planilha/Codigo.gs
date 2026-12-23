@@ -1,23 +1,14 @@
 // Confirmações de presença: João & Bruna
-// Cole este código em https://script.google.com, execute "configurar" uma vez
+// Fica em https://script.google.com, na conta do João. Execute "configurar" uma vez
 // e implante como app da Web (executar como: eu; acesso: qualquer pessoa).
 
+const PLANILHA_ID = '1m8bntBrMPEOd375V7b7M2i5U0HnnkGfRD-9i8d2fHI0';
 const CONFIRMADOS = 'Confirmados';
 const NAO_VAO = 'Não vão';
 
-// Cria a planilha no seu Drive e agenda o e-mail diário com o Excel.
+// Agenda o e-mail diário com o Excel e manda o primeiro, como teste.
 function configurar() {
   const props = PropertiesService.getScriptProperties();
-  if (!props.getProperty('PLANILHA_ID')) {
-    const ss = SpreadsheetApp.create('Confirmações de presença - João e Bruna', 1000, 6);
-    ss.setSpreadsheetTimeZone('America/Sao_Paulo');
-    const a = ss.getSheets()[0].setName(CONFIRMADOS);
-    a.appendRow(['Nome', 'Idade', 'Convidado por', 'Recado', 'Respondeu em', 'Observação']);
-    const b = ss.insertSheet(NAO_VAO);
-    b.appendRow(['Nome', 'Recado', 'Respondeu em']);
-    [a, b].forEach((s) => { s.setFrozenRows(1); s.getRange('1:1').setFontWeight('bold'); s.setColumnWidth(1, 240); });
-    props.setProperty('PLANILHA_ID', ss.getId());
-  }
   ScriptApp.getProjectTriggers().forEach((t) => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('enviarExcel').timeBased().everyDays(1).atHour(8).inTimezone('America/Sao_Paulo').create();
   props.setProperty('NOVAS', '1');
@@ -25,7 +16,7 @@ function configurar() {
 }
 
 function planilha() {
-  return SpreadsheetApp.openById(PropertiesService.getScriptProperties().getProperty('PLANILHA_ID'));
+  return SpreadsheetApp.openById(PLANILHA_ID);
 }
 
 // Impede que um texto digitado pelo convidado vire fórmula na planilha.
@@ -73,7 +64,7 @@ function enviarExcel() {
   if (props.getProperty('NOVAS') !== '1') return;
   props.setProperty('NOVAS', '0');
   try {
-    const arquivo = DriveApp.getFileById(props.getProperty('PLANILHA_ID')); // DriveApp dá a permissão para exportar
+    DriveApp.getFileById(PLANILHA_ID); // faz o Google pedir a permissão que a exportação usa
     const ss = planilha();
     const total = ss.getSheetByName(CONFIRMADOS).getLastRow() - 1;
     const nao = ss.getSheetByName(NAO_VAO).getLastRow() - 1;
@@ -84,7 +75,7 @@ function enviarExcel() {
       to: Session.getEffectiveUser().getEmail(),
       subject: 'Confirmações de presença: ' + total + ' confirmados',
       body: 'Pessoas confirmadas: ' + total + '\nRespostas "não poderei ir": ' + nao +
-        '\n\nO Excel com todos está em anexo. Planilha sempre atualizada:\n' + arquivo.getUrl(),
+        '\n\nO Excel com todos está em anexo. Planilha sempre atualizada:\n' + ss.getUrl(),
       attachments: [xlsx],
     });
   } catch (err) {
