@@ -1,23 +1,15 @@
 {
- "trash": {
-  "name": "Lixeira inox Brinox Spin 12L",
-  "price": 89.9
- },
- "glasses": {
-  "name": "Jogo de taças de cristal Haus Concept",
-  "price": 104.9
- },
- "bowls": {
-  "name": "Jogo de potes de vidro Brinox",
-  "price": 114.9
- },
- "frypans": {
-  "name": "Jogo de frigideiras Tramontina Caribe",
-  "price": 119.99
- },
  "rug": {
   "name": "Jogo de tapetes de cozinha",
   "price": 139.9
+ },
+ "champagne": {
+  "name": "Taças de champanhe de cristal Bohemia",
+  "price": 139.99
+ },
+ "bowls": {
+  "name": "Jogo de potes de vidro Brinox 12 peças",
+  "price": 144.9
  },
  "board": {
   "name": "Tábua de corte em teca Stolf",
@@ -34,6 +26,10 @@
  "toaster": {
   "name": "Sanduicheira Oster",
   "price": 149.99
+ },
+ "glasses": {
+  "name": "Jogo de taças de cristal Bohemia Colibri",
+  "price": 159.99
  },
  "popcorn": {
   "name": "Pipoqueira elétrica Mondial",
@@ -82,6 +78,10 @@
  "plates": {
   "name": "Aparelho de jantar e chá Tramontina",
   "price": 269.9
+ },
+ "frypan": {
+  "name": "Frigideira Tramontina Head Chef 24cm",
+  "price": 274.99
  },
  "fan": {
   "name": "Ventilador de mesa Arno 40cm",

@@ -7,6 +7,14 @@ const gifts = require('./_gifts.json');
 // ambiente INFINITEPAY_HANDLE na Vercel.
 const HANDLE = process.env.INFINITEPAY_HANDLE || 'joao-vitor-stopa';
 
+// Chave da API do checkout (começa com inchk_). Fica só na Vercel, na variável
+// INFINITEPAY_API_KEY, nunca no código. Com ela, o link já sai com os juros
+// de até 3x por conta dos noivos; acima de 3x o convidado paga os juros.
+// Sem ela, a regra vale pelo que estiver configurado no app da InfinitePay.
+const API_KEY = process.env.INFINITEPAY_API_KEY || '';
+const PARCELAS_SEM_JUROS = 3;
+const PRECO_MINIMO = 120;
+
 function findUrl(o) {
   if (!o || typeof o !== 'object') return null;
   for (const k of ['url', 'link', 'checkout_url', 'payment_url']) {
@@ -30,7 +38,7 @@ module.exports = async (req, res) => {
   let body = req.body;
   if (typeof body === 'string') { try { body = JSON.parse(body); } catch { body = {}; } }
   const gift = gifts[body && body.gift];
-  if (!gift) return res.status(400).json({ error: 'Presente não encontrado' });
+  if (!gift || gift.price < PRECO_MINIMO) return res.status(400).json({ error: 'Presente não encontrado' });
 
   const host = req.headers['x-forwarded-host'] || req.headers.host;
   const site = process.env.SITE_URL || `https://${host}`;
@@ -40,11 +48,16 @@ module.exports = async (req, res) => {
     order_nsu: `presente-${body.gift}-${Date.now()}`,
     redirect_url: `${site}/?presente=obrigado#presentes`,
   };
+  const headers = { 'Content-Type': 'application/json' };
+  if (API_KEY) {
+    headers['X-Api-Key'] = API_KEY;
+    payload.options = { assured_installments: PARCELAS_SEM_JUROS };
+  }
 
   try {
     const r = await fetch('https://api.checkout.infinitepay.io/links', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers,
       body: JSON.stringify(payload),
     });
     const data = await r.json().catch(() => ({}));
